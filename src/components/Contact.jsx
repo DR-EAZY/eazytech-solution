@@ -10,12 +10,12 @@ function Contact() {
         <div className="space-y-6">
           <div className="flex items-center justify-center gap-3">
             <Mail />
-            <p className="text-slate-300">youremail@gmail.com</p>
+            <p className="text-slate-300">adeisrael84.com</p>
           </div>
 
           <div className="flex items-center justify-center gap-3">
             <Phone />
-            <p className="text-slate-300">+234 XXX XXX XXXX</p>
+            <p className="text-slate-300">+234 905 237 1749</p>
           </div>
 
           <div className="flex items-center justify-center gap-3">
